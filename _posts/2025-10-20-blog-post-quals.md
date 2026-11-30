@@ -58,9 +58,9 @@ Research Core
 
 **Date of completion:** very soon
 
-**Current status:** As of 4/8/26, on BioRxiv and submitted to *Analytical Chemistry*
+**Current status:** As of 11/30/26, published in *Analytical Chemistry*! (Preprint posted to bioRxiv 4/8/26)
 
-**Title:** *Statistical Principles Define an Open-Source Differential Analysis Workflow for Mass Spectrometry Imaging Experiments with Complex Designs: A Case Study of Osteoarthritis*
+**Title:** *Statistical Principles Define an Open-Source Differential Analysis Workflow for Mass Spectrometry Imaging Experiments with Complex Designs*
 
 **Author list and affiliations:** <ins>Ethan B T Rogers</ins><sup>1</sup>, Sai Srikanth Lakkimsetty<sup>1</sup>, Kylie Ariel Bemis<sup>1</sup>, Charles A Schurman<sup>2</sup>, Peggi M Angel<sup>3</sup>, Birgit Schilling<sup>2</sup>, Olga Vitek<sup>1</sup>
 <sup>1</sup>Khoury College of Computer Sciences, Northeastern University, Boston MA \\
@@ -70,7 +70,8 @@ Research Core
 **Abstract:**
 Mass spectrometry imaging (MSI) characterizes the spatial heterogeneity of molecular abundances in biological samples. Experiments with complex designs, involving multiple conditions and multiple samples, provide particularly useful insight into differential abundance of analytes. However, analyses of these experiments require attention to details such as signal processing, selection of regions of interest, and statistical methodology. This manuscript contributes a statistical analysis workflow for detecting differentially abundant analytes in MSI experiments with complex designs. Using a case study of histologic samples of human tibial plateaus from knees of osteoarthritis patients and cadaveric controls, as well as simulated datasets, we illustrate the impact of the analysis decisions. We illustrate the importance of signal processing and feature aggregation for preserving biological relevance and alleviating the stringency of multiple testing. We further demonstrate the importance of selecting regions of interest in ways that are compatible with differential analysis. Finally, we contrast several common statistical models for differential analysis, showcase the appropriate use of replication, and demonstrate model-based calculation of sample size for followup investigations. The discussion is accompanied by detailed recommendations and an open-source R-based implementation that can be followed by other investigations.
 
-**Link:** 
+**Links:** 
+- Published paper ([*Analytical Chemistry*](https://doi.org/10.1021/acs.analchem.6c02397))
 - Preprint ([bioRxiv](https://doi.org/10.64898/2026.04.08.717212))
 
 **Journal:** [Analytical Chemistry](https://pubs.acs.org/journal/ancham), part of the American Chemical Society. From their website: 
@@ -96,7 +97,7 @@ Some stats (from 2025):
 
 **Date of presentation to PHI group:** coming soon
 
-**Other details:** This work has been previously presented in posters at two conferences, ASMS (2025) and IMSIS3 (2025). Reprints available upon request.
+**Other details:** This work has been previously presented in posters at two conferences, ASMS (2025) and IMSIS3 (2025).
 
 Teaching Requirement
 ======
