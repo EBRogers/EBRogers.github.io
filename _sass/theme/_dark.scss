@@ -8,11 +8,11 @@ $dark-gray                  : mix(#000, $gray, 40%);
 $darker-gray                : mix(#000, $gray, 60%);
 $light-gray                 : mix(#fff, $gray, 50%);
 
-$background                 : #2a3244;
+$background                 : #0f1014;
 $background-light           : mix(#fff, $background, 80%);
 $background-lighter         : mix(#fff, $background, 90%);
 $text                       : #ffffff;
-$link                       : #0ea1c5;
+$link                       : #9a9cff;
 $link-dark                  : mix(#000, $link, 25%);
 $link-light                 : mix(#fff, $link, 25%);
 
@@ -44,11 +44,22 @@ html[data-theme="dark"] {
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : #{$light-gray};
     --global-link-color                 : #{$link};
-    --global-link-color-hover           : #{$link-dark};
-    --global-link-color-visited         : #{$link-light};
+    --global-link-color-hover           : #c4c6ff;
+    --global-link-color-visited         : #{$link};
     --global-masthead-link-color        : #{$text};
     --global-masthead-link-color-hover  : #{$background-light};
-    --global-text-color                 : #{$text};
+    --global-text-color                 : #e6e7ee;
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$background-lighter};
+
+    /* Accent palette: blue-violet glow on neutral near-black */
+    --accent                            : #9a9cff;
+    --accent-strong                     : #c4c6ff;
+    --accent-soft                       : rgba(154, 156, 255, 0.10);
+    --accent-border                     : rgba(154, 156, 255, 0.24);
+    --accent-glow                       : rgba(120, 124, 255, 0.30);
+    --surface                           : #17181e;
+    --surface-muted                     : #14151a;
+    --text-strong                       : #f3f4f8;
+    --text-muted                        : #a9abb8;
 }

@@ -24,6 +24,7 @@ $sans-serif-narrow          : $inter;
 $helvetica                  : Helvetica, "Helvetica Neue", Arial, sans-serif;
 
 /* Serif typefaces */
+$fraunces                   : "Fraunces", Georgia, "Times New Roman", serif;
 $georgia                    : Georgia, serif;
 $times                      : Times, serif;
 $bodoni                     : "Bodoni MT", serif;
@@ -41,7 +42,7 @@ $type-size-7                : 0.6875em; // ~11px
 $type-size-8                : 0.625em;  // ~10px
 
 $global-font-family         : $inter;
-$header-font-family         : $inter;
+$header-font-family         : $fraunces;
 $caption-font-family        : $serif;
 
 /* ==========================================================================

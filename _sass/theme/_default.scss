@@ -36,12 +36,23 @@ $sidebar-screen-min-width   : 1024px;
     --global-code-background-color      : #fafafa;
     --global-code-text-color            : #{$darker-gray};
     --global-fig-caption-color          : mix(#fff,  #{$dark-gray}, 25%);
-    --global-link-color                 : #52adc8;
-    --global-link-color-hover           : mix(#000, #2f7f93, 25%);
-    --global-link-color-visited         : mix(#fff, #2f7f93, 25%);  
+    --global-link-color                 : #4b36d6;
+    --global-link-color-hover           : #33229e;
+    --global-link-color-visited         : #4b36d6;
     --global-masthead-link-color        : #{$dark-gray};
     --global-masthead-link-color-hover  : mix(#000, #{$gray}, 25%);    
     --global-text-color                 : #{$dark-gray};
     --global-text-color-light           : #{$light-gray};
     --global-thead-color                : #{$lighter-gray};
+
+    /* Accent palette: deep blue-violet */
+    --accent                            : #4b36d6;
+    --accent-strong                     : #33229e;
+    --accent-soft                       : #efedff;
+    --accent-border                     : rgba(75, 54, 214, 0.22);
+    --accent-glow                       : rgba(75, 54, 214, 0.18);
+    --surface                           : #ffffff;
+    --surface-muted                     : #f7f7fb;
+    --text-strong                       : #1b1a2e;
+    --text-muted                        : #5b5a70;
 }

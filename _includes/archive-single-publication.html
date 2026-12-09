@@ -1,0 +1,23 @@
+{% include base_path %}
+{% comment %}
+  Publication card for /publications/. Optional front-matter fields:
+  paperurl, preprinturl, codeurl, slidesurl, bibtexurl, featured (true/false).
+{% endcomment %}
+<article class="pub-card{% if post.featured %} pub-card--featured{% endif %}" itemscope itemtype="http://schema.org/CreativeWork">
+  <p class="pub-card__meta">
+    <span class="pub-card__venue">{{ post.venue }}</span>
+    <span class="pub-card__year">{{ post.date | date: "%Y" }}</span>
+    {% if post.featured %}<span class="pub-card__badge">New</span>{% endif %}
+  </p>
+  <h2 class="pub-card__title" itemprop="headline">
+    <a href="{{ base_path }}{{ post.url }}" rel="permalink">{{ post.title }}</a>
+  </h2>
+  {% if post.citation %}<p class="pub-card__citation">{{ post.citation }}</p>{% endif %}
+  <div class="pub-card__links">
+    {% if post.paperurl %}<a class="pill pill--primary" href="{{ post.paperurl }}" target="_blank">Paper</a>{% endif %}
+    {% if post.preprinturl %}<a class="pill" href="{{ post.preprinturl }}" target="_blank">Preprint</a>{% endif %}
+    {% if post.codeurl %}<a class="pill" href="{{ post.codeurl }}" target="_blank">Code</a>{% endif %}
+    {% if post.slidesurl %}<a class="pill" href="{{ post.slidesurl }}" target="_blank">Slides</a>{% endif %}
+    {% if post.bibtexurl %}<a class="pill" href="{{ post.bibtexurl }}">BibTeX</a>{% endif %}
+  </div>
+</article>
