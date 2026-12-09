@@ -1,0 +1,3 @@
+# Local development overrides, loaded only by docker-compose.yaml.
+# Points asset links at the local server instead of https://ebrogers.github.io.
+url: http://localhost:4000

@@ -5,4 +5,8 @@ services:
     volumes: [ .:/usr/src/app ]
     ports: [ 4000:4000 ]
     user: 1000:1000
-    command: jekyll serve -H 0.0.0.0 -w
+    # Jekyll replaces the site URL with the bind host (0.0.0.0) in development,
+    # which breaks fonts at localhost. Use production mode plus the localhost URL
+    # from _config.dev.yml instead.
+    environment: [ JEKYLL_ENV=production ]
+    command: jekyll serve -H 0.0.0.0 -w --force_polling --config _config.yml,_config.dev.yml
